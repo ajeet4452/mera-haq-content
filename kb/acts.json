@@ -20609,7 +20609,7 @@
      "number": "36",
      "title": "गिरफ्तारी के समय पुलिस की पहचान और गिरफ्तारी का मेमो",
      "part": "अध्याय 5 — अभियुक्तों की गिरफ्तारी",
-     "kitabi": "Every police officer while making an arrest shall— (a) bear an accurate, visible and clear identification of his name which will facilitate easy identification; (b) prepare a memorandum of arrest which shall be— (i) attested by at least one witness, who is a member of the family of the person arrested or a respectable member of the locality where the arrest is made; *(ii)* countersigned by the person arrested; and (c) inform the person arrested, unless the memorandum is attested by a member of his family, that he has a right to have a relative or a friend or any other person named by him to be informed of his arrest. ### 37. The State Government shall— (a) establish a police control room in every district and at State level; (b) designate a police officer in every district and in every police station, not below the rank of Assistant Sub-Inspector of Police who shall be responsible for maintaining the information about the names and addresses of the persons arrested, nature of the offence with which charged, which shall be prominently displayed in any manner including in digital mode in every police station and at the district headquarters. ---",
+     "kitabi": "Every police officer while making an arrest shall— (a) bear an accurate, visible and clear identification of his name which will facilitate easy identification; (b) prepare a memorandum of arrest which shall be— (i) attested by at least one witness, who is a member of the family of the person arrested or a respectable member of the locality where the arrest is made; *(ii)* countersigned by the person arrested; and (c) inform the person arrested, unless the memorandum is attested by a member of his family, that he has a right to have a relative or a friend or any other person named by him to be informed of his arrest.",
      "aasan": "गिरफ्तार करने वाले अधिकारी को अपने नाम की साफ पहचान पहनी होनी चाहिए। गिरफ्तारी का मेमो बनता है जिस पर परिवार के किसी सदस्य या इलाके के किसी सम्मानित व्यक्ति के हस्ताक्षर होते हैं और गिरफ्तार व्यक्ति भी उस पर हस्ताक्षर करता है। मेमो पर परिवार के सदस्य के हस्ताक्षर न हों तो पुलिस को बताना होगा कि आपको किसी को सूचना देने का अधिकार है।",
      "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 36",
      "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
@@ -20859,7 +20859,7 @@
      "number": "62",
      "title": "गिरफ्तारी सिर्फ कानून के हिसाब से",
      "part": "अध्याय 5 — अभियुक्तों की गिरफ्तारी",
-     "kitabi": "No arrest shall be made except in accordance with the provisions of this Sanhita or any other law for the time being in force providing for arrest. ### CHAPTER VI #### PROCESSES TO COMPEL APPEARANCE ### A.—Summons",
+     "kitabi": "No arrest shall be made except in accordance with the provisions of this Sanhita or any other law for the time being in force providing for arrest. ### CHAPTER VI ##### PROCESSES TO COMPEL APPEARANCE ### A.—Summons",
      "aasan": "गिरफ्तारी सिर्फ इस संहिता या किसी अन्य प्रचलित कानून के प्रावधानों के अनुसार ही की जा सकती है, उसके बाहर नहीं।",
      "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 62",
      "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
@@ -21396,6 +21396,166 @@
      "questions": []
     },
     {
+     "number": "145",
+     "title": "भरण-पोषण की अर्जी किस जिले में दी जाए",
+     "part": "अध्याय 10 — पत्नी, बच्चों और माता-पिता का भरण-पोषण",
+     "kitabi": "(1) Proceedings under section 144 may be taken against any person in any district— (a) where he is; or (b) where he or his wife resides; or (c) where he last resided with his wife, or as the case may be, with the mother of the illegitimate child; or (d) where his father or mother resides. Procedure. --- Alteration in allowance. Enforcement of order of maintenance. (2) All evidence in such proceedings shall be taken in the presence of the person against whom an order for payment of maintenance is proposed to be made, or, when his personal attendance is dispensed with, in the presence of his advocate, and shall be recorded in the manner prescribed for summons-cases: Provided that if the Magistrate is satisfied that the person against whom an order for payment of maintenance is proposed to be made is wilfully avoiding service, or wilfully neglecting to attend the Court, the Magistrate may proceed to hear and determine the case *ex parte* and any order so made may be set aside for good cause shown on an application made within three months from the date thereof subject to such terms including terms as to payment of costs to the opposite party as the Magistrate may think just and proper. (3) The Court in dealing with applications under section 144 shall have power to make such order as to costs as may be just.",
+     "aasan": "अर्जी उस जिले में दी जा सकती है जहाँ वह व्यक्ति रहता है, जहाँ उसकी पत्नी रहती है, जहाँ उसने आखिरी बार पत्नी के साथ रहा हो, या जहाँ उसके माता-पिता रहते हों।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 145",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "146",
+     "title": "भत्ते में बदलाव",
+     "part": "अध्याय 10 — पत्नी, बच्चों और माता-पिता का भरण-पोषण",
+     "kitabi": "(1) On proof of a change in the circumstances of any person, receiving, under section 144 a monthly allowance for the maintenance or interim maintenance, or ordered under the same section to pay a monthly allowance for the maintenance, or interim maintenance, to his wife, child, father or mother, as the case may be, the Magistrate may make such alteration, as he thinks fit, in the allowance for the maintenance or the interim maintenance, as the case may be. (2) Where it appears to the Magistrate that in consequence of any decision of a competent Civil Court, any order made under section 144 should be cancelled or varied, he shall cancel the order or, as the case may be, vary the same accordingly. (3) Where any order has been made under section 144 in favour of a woman who has been divorced by, or has obtained a divorce from, her husband, the Magistrate shall, if he is satisfied that— (a) the woman has, after the date of such divorce, remarried, cancel such order as from the date of her remarriage; (b) the woman has been divorced by her husband and that she has received, whether before or after the date of the said order, the whole of the sum which, under any customary or personal law applicable to the parties, was payable on such divorce, cancel such order,— (i) in the case where such sum was paid before such order, from the date on which such order was made; *(ii)* in any other case, from the date of expiry of the period, if any, for which maintenance has been actually paid by the husband to the woman; (c) the woman has obtained a divorce from her husband and that she had voluntarily surrendered her rights to maintenance or interim maintenance, as the case may be, after her divorce, cancel the order from the date thereof. (4) At the time of making any decree for the recovery of any maintenance or dowry by any person, to whom a monthly allowance for the maintenance and interim maintenance or any of them has been ordered to be paid under section 144, the Civil Court shall take into account the sum which has been paid to, or recovered by, such person as monthly allowance for the maintenance and interim maintenance or any of them, as the case may be, in pursuance of the said order.",
+     "aasan": "अगर हालात बदल जाएँ — आय बढ़े या घटे — तो मजिस्ट्रेट भत्ते की राशि घटा या बढ़ा सकता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 146",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "147",
+     "title": "आदेश की मुफ्त प्रति",
+     "part": "अध्याय 10 — पत्नी, बच्चों और माता-पिता का भरण-पोषण",
+     "kitabi": "A copy of the order of maintenance or interim maintenance and expenses of proceedings, as the case may be, shall be given without payment to the person in whose favour it is made, or to his guardian, if any, or to the person to whom the allowance for the maintenance or the allowance for the interim maintenance and expenses of proceeding, as the case may be, is to be paid; and such order may be enforced by any Magistrate in any place where the person against whom it is made may be, on such Magistrate being satisfied as to the identity of the parties and the non-payment of the allowance, or as the case may be, expenses, due. ### CHAPTER XI ##### MAINTENANCE OF PUBLIC ORDER AND TRANQUILLITY ### A.—Unlawful assemblies",
+     "aasan": "भरण-पोषण के आदेश की प्रति उस व्यक्ति को मुफ्त दी जाती है जिसके पक्ष में आदेश हुआ है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 147",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "148",
+     "title": "अवैध जमावड़े को तितर-बितर करना",
+     "part": "अध्याय 11 — लोक व्यवस्था और शांति बनाए रखना",
+     "kitabi": "(1) Any Executive Magistrate or officer in charge of a police station or, in the absence of such officer in charge, any police officer, not below the rank of a sub-inspector, may command any unlawful assembly, or any assembly of five or more persons likely to cause a disturbance of the public peace, to disperse; and it shall thereupon be the duty of the members of such assembly to disperse accordingly. (2) If, upon being so commanded, any such assembly does not disperse, or if, without being so commanded, it conducts itself in such a manner as to show a determination not to disperse, any Executive Magistrate or police officer referred to in sub-section (1), may proceed to disperse such assembly by force, and may require the assistance of any person, not being an officer or member of the armed forces and acting as such, for the purpose of dispersing such assembly, and, if necessary, arresting and confining the persons who form part of it, in order to disperse such assembly or that they may be punished according to law.",
+     "aasan": "कार्यपालक मजिस्ट्रेट या थाना प्रभारी अवैध जमावड़े को, या ऐसे पाँच या अधिक लोगों के जमाव को जिससे शांति भंग हो सकती है, तितर-बितर होने का आदेश दे सकता है, और सबको उस आदेश का पालन करना होता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 148",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "149",
+     "title": "बल से तितर-बितर करना",
+     "part": "अध्याय 11 — लोक व्यवस्था और शांति बनाए रखना",
+     "kitabi": "(1) If any assembly referred to in sub-section (1) of section 148 cannot otherwise be dispersed, and it is necessary for the public security that it should be dispersed, the District Magistrate or any other Executive Magistrate authorised by him, who is present, may cause it to be dispersed by the armed forces. (2) Such Magistrate may require any officer in command of any group of persons belonging to the armed forces to disperse the assembly with the help of the armed forces under his command, and to arrest and confine such persons forming part of it as the Executive Magistrate may direct, or as it may be necessary to arrest and confine in order to disperse the assembly or to have them punished according to law. (3) Every such officer of the armed forces shall obey such requisition in such manner as he thinks fit, but in so doing he shall use as little force, and do as little injury to person and property, as may be consistent with dispersing the assembly and arresting and detaining such persons.",
+     "aasan": "अगर जमावड़ा दूसरे तरीके से न छटे और लोक सुरक्षा के लिए जरूरी हो, तो जिला मजिस्ट्रेट या अधिकृत कार्यपालक मजिस्ट्रेट सशस्त्र बल की मदद से उसे तितर-बितर करा सकता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 149",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "150",
+     "title": "सशस्त्र बल का अधिकारी स्वयं कार्रवाई करे",
+     "part": "अध्याय 11 — लोक व्यवस्था और शांति बनाए रखना",
+     "kitabi": "When the public security is manifestly endangered by any such assembly and no Executive Magistrate can be communicated with, any commissioned or gazetted officer of the armed forces may disperse such assembly with the help of the armed forces under his command, and may arrest and confine any persons forming part of it, in order to disperse such assembly or that they may be punished according to law; but if, while he is acting under this section, it becomes practicable for him to communicate with an Executive Magistrate, he shall do so, and shall thenceforward obey the instructions of the Magistrate, as to whether he shall or shall not continue such action.",
+     "aasan": "अगर लोक सुरक्षा को स्पष्ट खतरा हो और किसी कार्यपालक मजिस्ट्रेट से संपर्क न हो सके, तो सशस्त्र बल का अधिकारी भी उस जमावड़े को तितर-बितर कर सकता है और उसमें शामिल लोगों को पकड़ सकता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 150",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "151",
+     "title": "ऐसी कार्रवाई पर मुकदमे की मंजूरी",
+     "part": "अध्याय 11 — लोक व्यवस्था और शांति बनाए रखना",
+     "kitabi": "(1) No prosecution against any person for any act purporting to be done under section 148, section 149 or section 150 shall be instituted in any Criminal Court except— (a) with the sanction of the Central Government where such person is an officer or member of the armed forces; (b) with the sanction of the State Government in any other case. (2) (a) No Executive Magistrate or police officer acting under any of the said sections in good faith; Dispersal of assembly by use of civil force. Use of armed forces to disperse assembly. Power of certain armed force officers to disperse assembly. Protection against prosecution for acts done under sections 148, 149 and 150. --- Conditional order for removal of nuisance. (b) no person doing any act in good faith in compliance with a requisition under section 148 or section 149; (c) no officer of the armed forces acting under section 150 in good faith; (d) no member of the armed forces doing any act in obedience to any order which he was bound to obey, shall be deemed to have thereby committed an offence. (3) In this section and in the preceding sections of this Chapter,— (a) the expression \"armed forces\" means the army, naval and air forces, operating as land forces and includes any other armed forces of the Union so operating; (b) \"officer\", in relation to the armed forces, means a person commissioned, gazetted or in pay as an officer of the armed forces and includes a junior commissioned officer, a warrant officer, a petty officer, a non-commissioned officer and a non-gazetted officer; (c) \"member\", in relation to the armed forces, means a person in the armed forces other than an officer. ### B.—Public nuisances",
+     "aasan": "धारा 148, 149 या 150 के तहत की गई कार्रवाई के लिए मुकदमा तब तक नहीं चलाया जा सकता जब तक सरकार की मंजूरी न मिले — सशस्त्र बल के सदस्य के लिए केंद्र सरकार, और अन्य के लिए राज्य सरकार।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 151",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "152",
+     "title": "सार्वजनिक रास्ते या जगह पर रुकावट का आदेश",
+     "part": "अध्याय 11 — लोक व्यवस्था और शांति बनाए रखना",
+     "kitabi": "(1) Whenever a District Magistrate or a Sub-divisional Magistrate or any other Executive Magistrate specially empowered in this behalf by the State Government, on receiving the report of a police officer or other information and on taking such evidence (if any) as he thinks fit, considers— (a) that any unlawful obstruction or nuisance should be removed from any public place or from any way, river or channel which is or may be lawfully used by the public; or (b) that the conduct of any trade or occupation, or the keeping of any goods or merchandise, is injurious to the health or physical comfort of the community, and that in consequence such trade or occupation should be prohibited or regulated or such goods or merchandise should be removed or the keeping thereof regulated; or (c) that the construction of any building, or, the disposal of any substance, as is likely to occasion conflagration or explosion, should be prevented or stopped; or (d) that any building, tent or structure, or any tree is in such a condition that it is likely to fall and thereby cause injury to persons living or carrying on business in the neighbourhood or passing by, and that in consequence the removal, repair or support of such building, tent or structure, or the removal or support of such tree, is necessary; or (e) that any tank, well or excavation adjacent to any such way or public place should be fenced in such manner as to prevent danger arising to the public; or (f) that any dangerous animal should be destroyed, confined or otherwise disposed of, such Magistrate may make a conditional order requiring the person causing such obstruction or nuisance, or carrying on such trade or occupation, or keeping any such goods or merchandise, or owning, possessing or controlling such building, tent, structure, substance, tank, well or excavation, or owning or possessing such animal or tree, within a time to be fixed in the order— (i) to remove such obstruction or nuisance; or *(ii)* to desist from carrying on, or to remove or regulate in such manner as may be directed, such trade or occupation, or to remove such goods or merchandise, or to regulate the keeping thereof in such manner as may be directed; or *(iii)* to prevent or stop the construction of such building, or to alter the disposal of such substance; or *(iv)* to remove, repair or support such building, tent or structure, or to remove or support such trees; or (v) to fence such tank, well or excavation; or *(vi)* to destroy, confine or dispose of such dangerous animal in the manner provided in the said order, or, if he objects so to do, to appear before himself or some other Executive Magistrate subordinate to him at a time and place to be fixed by the order, and show cause, in the manner hereinafter provided, why the order should not be made absolute. (2) No order duly made by a Magistrate under this section shall be called in question in any Civil Court. *Explanation.*—A \"public place\" includes also property belonging to the State, camping grounds and grounds left unoccupied for sanitary or recreative purposes.",
+     "aasan": "जिला मजिस्ट्रेट या अधिकृत कार्यपालक मजिस्ट्रेट आदेश दे सकता है कि सार्वजनिक रास्ते, नदी या जगह पर जो रुकावट, उपद्रव या खतरा है उसे हटाया जाए, या किसी नुकसानदेह काम को रोका जाए।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 152",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "153",
+     "title": "आदेश कैसे पहुँचाया जाए",
+     "part": "अध्याय 11 — लोक व्यवस्था और शांति बनाए रखना",
+     "kitabi": "(1) The order shall, if practicable, be served on the person against whom it is made, in the manner herein provided for service of summons. (2) If such order cannot be so served, it shall be notified by proclamation published in such manner as the State Government may, by rules, direct, and a copy thereof shall be stuck up at such place or places as may be fittest for conveying the information to such person.",
+     "aasan": "आदेश संभव हो तो उसी व्यक्ति को समन की तरह दिया जाता है; न दिया जा सके तो सार्वजनिक उद्घोषणा से सूचित किया जाता है और उसकी प्रति संबंधित जगह पर चिपकाई जाती है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 153",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "154",
+     "title": "आदेश का पालन या कारण बताना",
+     "part": "अध्याय 11 — लोक व्यवस्था और शांति बनाए रखना",
+     "kitabi": "The person against whom such order is made shall— (a) perform, within the time and in the manner specified in the order, the act directed thereby; or (b) appear in accordance with such order and show cause against the same; and such appearance or hearing may be permitted through audio-video conferencing.",
+     "aasan": "जिस पर आदेश लागू है, उसे तय समय में वह काम करना होता है, या अदालत में उपस्थित होकर आदेश के खिलाफ कारण बताना होता है — और यह उपस्थिति वीडियो कॉन्फ्रेंसिंग से भी हो सकती है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 154",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "155",
+     "title": "आदेश न मानने पर",
+     "part": "अध्याय 11 — लोक व्यवस्था और शांति बनाए रखना",
+     "kitabi": "If the person against whom an order is made under section 154 does not perform such act or appear and show cause, he shall be liable to the penalty specified in that behalf in section 223 of the Bharatiya Nyaya Sanhita, 2023, and the order shall be made absolute.",
+     "aasan": "अगर वह न काम करे और न कारण बताने आए, तो उस पर भारतीय न्याय संहिता की धारा 223 में तय दंड लगता है और आदेश पक्का मान लिया जाता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 155",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "156",
+     "title": "सार्वजनिक अधिकार पर सवाल",
+     "part": "अध्याय 11 — लोक व्यवस्था और शांति बनाए रखना",
+     "kitabi": "(1) Where an order is made under section 152 for the purpose of preventing obstruction, nuisance or danger to the public in the use of any way, river, channel or place, the Magistrate shall, on the appearance before him of the person against whom the order was made, question him as to whether he denies the existence of any public right in respect of the way, river, channel or place, and if he does so, the Magistrate shall, before proceeding under section 157, inquire into the matter. (2) If in such inquiry the Magistrate finds that there is any reliable evidence in support of such denial, he shall stay the proceedings until the matter of the existence of such right has been decided by a competent Court; and, if he finds that there is no such evidence, he shall proceed as laid down in section 157. (3) A person who has, on being questioned by the Magistrate under sub-section (1), Service or notification of order. Person to whom order is addressed to obey or show cause. Penalty for failure to comply with section 154. Procedure where existence of public right is denied. --- Procedure where person against whom order is made under section 152 appears to show cause. Power of Magistrate to direct local investigation and examination of an expert. Power of Magistrate to furnish written instructions, etc. Procedure on order being made absolute and consequences of disobedience. Injunction pending inquiry. failed to deny the existence of a public right of the nature therein referred to, or who, having made such denial, has failed to adduce reliable evidence in support thereof, shall not in the subsequent proceedings be permitted to make any such denial.",
+     "aasan": "सार्वजनिक रास्ते या जगह से जुड़े आदेश में जब वह व्यक्ति उपस्थित हो, तो मजिस्ट्रेट उससे पूछता है कि क्या वह किसी सार्वजनिक अधिकार से इनकार करता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 156",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "157",
+     "title": "साक्ष्य लेना और आदेश की पुष्टि",
+     "part": "अध्याय 11 — लोक व्यवस्था और शांति बनाए रखना",
+     "kitabi": "(1) If the person against whom an order under section 152 is made appears and shows cause against the order, the Magistrate shall take evidence in the matter as in a summons-case. (2) If the Magistrate is satisfied that the order, either as originally made or subject to such modification as he considers necessary, is reasonable and proper, the order shall be made absolute without modification or, as the case may be, with such modification. (3) If the Magistrate is not so satisfied, no further proceedings shall be taken in the case: Provided that the proceedings under this section shall be completed, as soon as possible, within a period of ninety days, which may be extended for the reasons to be recorded in writing, to one hundred and twenty days.",
+     "aasan": "अगर वह व्यक्ति कारण बताए, तो मजिस्ट्रेट समन-मामले की तरह साक्ष्य लेता है और तय करता है कि आदेश उचित है या नहीं, और जरूरत हो तो उसमें बदलाव करता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 157",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "158",
+     "title": "स्थानीय जाँच या विशेषज्ञ की मदद",
+     "part": "अध्याय 11 — लोक व्यवस्था और शांति बनाए रखना",
+     "kitabi": "The Magistrate may, for the purposes of an inquiry under section 156 or section 157— (a) direct a local investigation to be made by such person as he thinks fit; or (b) summon and examine an expert.",
+     "aasan": "मजिस्ट्रेट जाँच के लिए किसी व्यक्ति से स्थानीय जाँच करा सकता है या किसी विशेषज्ञ को बुलाकर पूछताछ कर सकता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 158",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "159",
+     "title": "स्थानीय जाँच का खर्च और रिपोर्ट",
+     "part": "अध्याय 11 — लोक व्यवस्था और शांति बनाए रखना",
+     "kitabi": "(1) Where the Magistrate directs a local investigation by any person under section 158, the Magistrate may— (a) furnish such person with such written instructions as may seem necessary for his guidance; (b) declare by whom the whole or any part of the necessary expenses of the local investigation shall be paid. (2) The report of such person may be read as evidence in the case. (3) Where the Magistrate summons and examines an expert under section 158, the Magistrate may direct by whom the costs of such summoning and examination shall be paid.",
+     "aasan": "स्थानीय जाँच करने वाले को लिखित निर्देश दिए जाते हैं और तय होता है कि उसका खर्च कौन उठाएगा; उसकी रिपोर्ट साक्ष्य के तौर पर इस्तेमाल होती है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 159",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "160",
+     "title": "आदेश लागू होने की सूचना",
+     "part": "अध्याय 11 — लोक व्यवस्था और शांति बनाए रखना",
+     "kitabi": "(1) When an order has been made absolute under section 155 or section 157, the Magistrate shall give notice of the same to the person against whom the order was made, and shall further require him to perform the act directed by the order within the time to be fixed in the notice, and inform him that, in case of disobedience, he shall be liable to the penalty provided by section 223 of the Bharatiya Nyaya Sanhita, 2023. (2) If such act is not performed within the time fixed, the Magistrate may cause it to be performed, and may recover the costs of performing it, either by the sale of any building, goods or other property removed by his order, or by the distress and sale of any other movable property of such person within or without such Magistrate's local jurisdiction, and if such other property is without such jurisdiction, the order shall authorise its attachment and sale when endorsed by the Magistrate within whose local jurisdiction the property to be attached is found. (3) No suit shall lie in respect of anything done in good faith under this section.",
+     "aasan": "आदेश पक्का होने पर मजिस्ट्रेट उस व्यक्ति को सूचना देता है और तय समय में उसका पालन करने को कहता है, साथ में न मानने के परिणाम भी बताता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 160",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
      "number": "173",
      "title": "एफआईआर दर्ज कराना — हर संज्ञेय अपराध की सूचना",
      "part": "अध्याय 13 — पुलिस को सूचना और जाँच की शक्तियाँ",
@@ -21538,5 +21698,5 @@
    ]
   }
  },
- "version": 6
+ "version": 7
 }
