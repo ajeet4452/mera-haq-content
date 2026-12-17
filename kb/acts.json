@@ -22744,6 +22744,506 @@
      "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 275",
      "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
      "questions": []
+    },
+    {
+     "number": "276",
+     "title": "समन पर डाक से दोष स्वीकार करना",
+     "part": "अध्याय 20 — मजिस्ट्रेट द्वारा समन-मामलों का विचारण",
+     "kitabi": "(1) Where a summons has been issued under section 229 and the accused desires to plead guilty to the charge without appearing before the Magistrate, he shall transmit to the Magistrate, by post or by messenger, a letter containing his plea and also the amount of fine specified in the summons. (2) The Magistrate may, in his discretion, convict the accused in his absence, on his plea of guilty and sentence him to pay the fine specified in the summons, and the amount transmitted by the accused shall be adjusted towards that fine, or where an advocate authorised by the accused in this behalf pleads guilty on behalf of the accused, the Magistrate shall record the plea as nearly as possible in the words used by the advocate and may, in his discretion, convict the accused on such plea and sentence him as aforesaid.",
+     "aasan": "अगर समन मिला हो और आरोपी अदालत आए बिना दोष स्वीकार करना चाहे, तो वह डाक या संदेशवाहक से पत्र भेजकर ऐसा कर सकता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 276",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "277",
+     "title": "अभियोजन के सबूत और आरोपी का बचाव",
+     "part": "अध्याय 20 — मजिस्ट्रेट द्वारा समन-मामलों का विचारण",
+     "kitabi": "(1) If the Magistrate does not convict the accused under section 275 or section 276, the Magistrate shall proceed to hear the prosecution and take all such evidence as may be produced in support of the prosecution, and also to hear the accused and take all such evidence as he produces in his defence. (2) The Magistrate may, if he thinks fit, on the application of the prosecution or the accused, issue a summons to any witness directing him to attend or to produce any document or other thing. (3) The Magistrate may, before summoning any witness on such application, require that the reasonable expenses of the witness incurred in attending for the purposes of the trial be deposited in Court.",
+     "aasan": "अगर मजिस्ट्रेट दोष स्वीकार करके सज़ा न दे, तो वह अभियोजन को सुनेगा, उसके सबूत लेगा और फिर आरोपी का बचाव सुनेगा।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 277",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "278",
+     "title": "बरी करने का आदेश",
+     "part": "अध्याय 20 — मजिस्ट्रेट द्वारा समन-मामलों का विचारण",
+     "kitabi": "(1) If the Magistrate, upon taking the evidence referred to in section 277 and such further evidence, if any, as he may, of his own motion, cause to be produced, finds the accused not guilty, he shall record an order of acquittal. (2) Where the Magistrate does not proceed in accordance with the provisions of section 364 or section 401, he shall, if he finds the accused guilty, pass sentence upon him according to law. (3) A Magistrate may, under section 275 or section 278, convict the accused of any offence triable under this Chapter, which from the facts admitted or proved he appears to have committed, whatever may be the nature of the complaint or summons, if the Magistrate is satisfied that the accused would not be prejudiced thereby.",
+     "aasan": "सबूत लेने के बाद अगर मजिस्ट्रेट को आरोपी निर्दोष लगे, तो वह बरी करने का आदेश देगा।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 278",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "279",
+     "title": "शिकायतकर्ता के न आने पर",
+     "part": "अध्याय 20 — मजिस्ट्रेट द्वारा समन-मामलों का विचारण",
+     "kitabi": "(1) If the summons has been issued on complaint, and on the day appointed for the appearance of the accused, or any day subsequent thereto to which the hearing may be adjourned, the complainant does not appear, the Magistrate shall, after giving thirty days' time to the complainant to be present, notwithstanding anything hereinbefore contained, acquit the accused, unless for some reason he thinks it proper to adjourn the hearing of the case to some other day: Provided that where the complainant is represented by an advocate or by the officer conducting the prosecution or where the Magistrate is of opinion that the personal attendance of the complainant is not necessary, the Magistrate may, dispense with his attendance and proceed with the case. (2) The provisions of sub-section (1) shall, so far as may be, apply also to cases where the non-appearance of the complainant is due to his death.",
+     "aasan": "अगर समन शिकायत पर जारी हुआ हो और तय तारीख़ पर शिकायतकर्ता न आए, तो मजिस्ट्रेट मामला खारिज कर सकता है या खुद ज़िम्मा लेकर चला सकता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 279",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "280",
+     "title": "शिकायत वापस लेना",
+     "part": "अध्याय 20 — मजिस्ट्रेट द्वारा समन-मामलों का विचारण",
+     "kitabi": "If a complainant, at any time before a final order is passed in any case under this Chapter, satisfies the Magistrate that there are sufficient grounds for permitting him to withdraw his complaint against the accused, or if there be more than one accused, against all or any of them, the Magistrate may permit him to withdraw the same, and shall thereupon acquit the accused against whom the complaint is so withdrawn. ---",
+     "aasan": "फ़ैसले से पहले शिकायतकर्ता अदालत को संतुष्ट करके शिकायत वापस ले सकता है, और तब आरोपी को मुक्त किया जा सकता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 280",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "281",
+     "title": "समन-मामले को वारंट-मामले में बदलना",
+     "part": "अध्याय 21 — सारांश विचारण",
+     "kitabi": "In any summons-case instituted otherwise than upon complaint, a Magistrate of the first class or, with the previous sanction of the Chief Judicial Magistrate, any other Judicial Magistrate, may, for reasons to be recorded by him, stop the proceedings at any stage without pronouncing any judgment and where such stoppage of proceedings is made after the evidence of the principal witnesses has been recorded, pronounce a judgment of acquittal, and in any other case, release the accused, and such release shall have the effect of discharge. 1 of 1871.",
+     "aasan": "बिना शिकायत वाले समन-मामले में मजिस्ट्रेट कारण लिखकर उसे वारंट-मामले की तरह चला सकता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 281",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "282",
+     "title": "छह महीने से अधिक सज़ा वाले अपराध में बदलाव",
+     "part": "अध्याय 20 — मजिस्ट्रेट द्वारा समन-मामलों का विचारण",
+     "kitabi": "When in the course of the trial of a summons-case relating to an offence punishable with imprisonment for a term exceeding six months, it appears to the Magistrate that in the interests of justice, the offence should be tried in accordance with the procedure for the trial of warrant-cases, such Magistrate may proceed to re-hear the case in the manner provided by this Sanhita for the trial of warrant-cases and may recall any witness who may have been examined. ### CHAPTER XXII ### SUMMARY TRIALS",
+     "aasan": "अगर अपराध में छह महीने से अधिक सज़ा हो सकती है और न्याय के हित में ज़रूरी लगे, तो मजिस्ट्रेट मामले को वारंट-मामले की तरह चलाएगा।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 282",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "283",
+     "title": "सारांश सुनवाई किन अपराधों में",
+     "part": "अध्याय 21 — सारांश विचारण",
+     "kitabi": "(1) Notwithstanding anything contained in this Sanhita— (a) any Chief Judicial Magistrate; (b) Magistrate of the first class, shall try in a summary way all or any of the following offences:— (i) theft, under sub-section (2) of section 303, section 305 or section 306 of the Bharatiya Nyaya Sanhita, 2023 where the value of the property stolen does not exceed twenty thousand rupees; *(ii)* receiving or retaining stolen property, under sub-section (2) of section 317 of the Bharatiya Nyaya Sanhita, 2023, where the value of the property does not exceed twenty thousand rupees; *(iii)* assisting in the concealment or disposal of stolen property under sub-section (5) of section 317 of the Bharatiya Nyaya Sanhita, 2023, where the value of such property does not exceed twenty thousand rupees; *(iv)* offences under sub-sections (2) and (3) of section 331 of the Bharatiya Nyaya Sanhita, 2023; (v) insult with intent to provoke a breach of the peace, under section 352, and criminal intimidation, under sub-sections (2) and (3) of section 351 of the Bharatiya Nyaya Sanhita, 2023; *(vi)* abetment of any of the foregoing offences; *(vii)* an attempt to commit any of the foregoing offences, when such attempt is an offence; *(viii)* any offence constituted by an act in respect of which a complaint may be made under section 20 of the Cattle-trespass Act, 1871. (2) The Magistrate may, after giving the accused a reasonable opportunity of being heard, for reasons to be recorded in writing, try in a summary way all or any of the offences not punishable with death or imprisonment for life or imprisonment for a term exceeding three years: Provided that no appeal shall lie against the decision of a Magistrate to try a case in a summary way under this sub-section. (3) When, in the course of a summary trial it appears to the Magistrate that the nature of the case is such that it is undesirable to try it summarily, the Magistrate shall recall any witnesses who may have been examined and proceed to re-hear the case in the manner provided by this Sanhita. Power to stop proceedings in certain cases. Power of Court to convert summonscases into warrant-cases. Power to try summarily. --- Summary trial by Magistrate of second class. Procedure for summary trials. Record in summary trials. Judgment in cases tried summarily. Language of record and judgment. Application of Chapter.",
+     "aasan": "मुख्य न्यायिक मजिस्ट्रेट और पहली श्रेणी के मजिस्ट्रेट चोरी जैसे तय अपराधों को सारांश तरीके से, यानी छोटी प्रक्रिया में, सुनेंगे।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 283",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "284",
+     "title": "दूसरी श्रेणी के मजिस्ट्रेट को सारांश शक्ति",
+     "part": "अध्याय 21 — सारांश विचारण",
+     "kitabi": "The High Court may confer on any Magistrate invested with the powers of a Magistrate of the second class power to try summarily any offence which is punishable only with fine or with imprisonment for a term not exceeding six months with or without fine, and any abetment of or attempt to commit any such offence.",
+     "aasan": "हाई कोर्ट दूसरी श्रेणी के मजिस्ट्रेट को ऐसे अपराध सारांश तरीके से सुनने की शक्ति दे सकती है जिनमें सिर्फ़ जुर्माना या छह महीने तक की सज़ा हो।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 284",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "285",
+     "title": "सारांश सुनवाई की प्रक्रिया और सज़ा की सीमा",
+     "part": "अध्याय 21 — सारांश विचारण",
+     "kitabi": "(1) In trials under this Chapter, the procedure specified in this Sanhita for the trial of summons-case shall be followed except as hereinafter mentioned. (2) No sentence of imprisonment for a term exceeding three months shall be passed in the case of any conviction under this Chapter.",
+     "aasan": "सारांश सुनवाई में समन-मामले वाली प्रक्रिया चलेगी, पर सज़ा तीन महीने से अधिक नहीं हो सकती।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 285",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "286",
+     "title": "सारांश मामले का रजिस्टर",
+     "part": "अध्याय 21 — सारांश विचारण",
+     "kitabi": "In every case tried summarily, the Magistrate shall enter, in such form as the State Government may direct, the following particulars, namely:— (a) the serial number of the case; (b) the date of the commission of the offence; (c) the date of the report or complaint; (d) the name of the complainant (if any); (e) the name, parentage and residence of the accused; (f) the offence complained of and the offence (if any) proved, and in cases coming under clause (i), clause *(ii)* or clause *(iii)* of sub-section (1) of section 283, the value of the property in respect of which the offence has been committed; (g) the plea of the accused and his examination (if any); (h) the finding; (i) the sentence or other final order; (j) the date on which proceedings terminated.",
+     "aasan": "हर सारांश मामले में मजिस्ट्रेट तय रूप में ब्यौरा दर्ज करेगा — मामला नंबर, अपराध की तारीख़, आरोपी का नाम, गवाह, और फ़ैसला।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 286",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "287",
+     "title": "सारांश मामले में सबूत का सार और फ़ैसला",
+     "part": "अध्याय 21 — सारांश विचारण",
+     "kitabi": "In every case tried summarily in which the accused does not plead guilty, the Magistrate shall record the substance of the evidence and a judgment containing a brief statement of the reasons for the finding.",
+     "aasan": "अगर आरोपी दोष स्वीकार न करे, तो मजिस्ट्रेट सबूत का सार और कारणों के साथ छोटा फ़ैसला लिखेगा।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 287",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "288",
+     "title": "रिकॉर्ड की भाषा और कंप्यूटर पर लिखना",
+     "part": "अध्याय 21 — सारांश विचारण",
+     "kitabi": "(1) Every such record and judgment shall be written in the language of the Court. (2) The High Court may authorise any Magistrate empowered to try offences summarily to prepare the aforesaid record or judgment or both by means of an officer appointed in this behalf by the Chief Judicial Magistrate, and the record or judgment so prepared shall be signed by such Magistrate. ### CHAPTER XXIII ##### PLEA BARGAINING",
+     "aasan": "रिकॉर्ड अदालत की भाषा में लिखा जाएगा; हाई कोर्ट अनुमति दे तो वह कंप्यूटर या अन्य साधन से भी तैयार हो सकता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 288",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "289",
+     "title": "अभियोग-सौदा किन मामलों में लागू",
+     "part": "अध्याय 23 — अभियोग-सौदा",
+     "kitabi": "(1) This Chapter shall apply in respect of an accused against whom— (a) the report has been forwarded by the officer in charge of the police station under section 193 alleging therein that an offence appears to have been committed by him other than an offence for which the punishment of death or of imprisonment for life or of imprisonment for a term exceeding seven years has been provided under the law for the time being in force; or (b) a Magistrate has taken cognizance of an offence on complaint, other than an offence for which the punishment of death or of imprisonment for life or of imprisonment for a term exceeding seven years, has been provided under the law for the time being in force, and after examining complainant and witnesses under section 223, issued the process under section 227, but does not apply where such offence affects the socio-economic condition of the country or has been committed against a woman, or a child. (2) For the purposes of sub-section (1), the Central Government shall, by notification, determine the offences under the law for the time being in force which shall be the offences affecting the socio-economic condition of the country.",
+     "aasan": "अभियोग-सौदे का रास्ता उन मामलों में खुलता है जिनमें सज़ा सात साल से कम की है, और कुछ अपराधों तथा महिलाओं व बच्चों के खिलाफ़ अपराधों पर लागू नहीं होता।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 289",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "290",
+     "title": "अभियोग-सौदे की अर्ज़ी — तीस दिन में",
+     "part": "अध्याय 23 — अभियोग-सौदा",
+     "kitabi": "(1) A person accused of an offence may file an application for plea bargaining within a period of thirty days from the date of framing of charge in the Court in which such offence is pending for trial. (2) The application under sub-section (1) shall contain a brief description of the case relating to which the application is filed including the offence to which the case relates and shall be accompanied by an affidavit sworn by the accused stating therein that he has voluntarily preferred, after understanding the nature and extent of punishment provided under the law for the offence, the plea bargaining in his case and that he has not previously been convicted by a Court in which he had been charged with the same offence. (3) After receiving the application under sub-section (1), the Court shall issue notice to the Public Prosecutor or the complainant of the case and to the accused to appear on the date fixed for the case. (4) When the Public Prosecutor or the complainant of the case and the accused appear on the date fixed under sub-section (3), the Court shall examine the accused *in camera,* where the other party in the case shall not be present, to satisfy itself that the accused has filed the application voluntarily and where— (a) the Court is satisfied that the application has been filed by the accused voluntarily, it shall provide time, not exceeding sixty days, to the Public Prosecutor or the complainant of the case and the accused to work out a mutually satisfactory disposition of the case which may include giving to the victim by the accused the compensation and other expenses during the case and thereafter fix the date for further hearing of the case; (b) the Court finds that the application has been filed involuntarily by the accused or he has previously been convicted by a Court in a case in which he had been charged with the same offence, it shall proceed further in accordance with the provisions of this Sanhita from the stage such application has been filed under sub-section (1).",
+     "aasan": "आरोप तय होने के तीस दिन के भीतर आरोपी अभियोग-सौदे की अर्ज़ी दे सकता है, और अदालत उस पर विचार करेगी।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 290",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "291",
+     "title": "आपसी समझौते की प्रक्रिया",
+     "part": "अध्याय 23 — अभियोग-सौदा",
+     "kitabi": "In working out a mutually satisfactory disposition under clause (a) of sub-section (4) of section 290, the Court shall follow the following procedure, namely:— (a) in a case instituted on a police report, the Court shall issue notice to the Public Prosecutor, the police officer who has investigated the case, the accused and the victim of the case to participate in the meeting to work out a satisfactory disposition of the case: Provided that throughout such process of working out a satisfactory disposition of the case, it shall be the duty of the Court to ensure that the entire process is completed voluntarily by the parties participating in the meeting: Provided further that the accused, if he so desires, may participate in such meeting with his advocate, if any, engaged in the case; (b) in a case instituted otherwise than on police report, the Court shall issue notice to the accused and the victim of the case to participate in a meeting to work out a satisfactory disposition of the case: Provided that it shall be the duty of the Court to ensure, throughout such process of working out a satisfactory disposition of the case, that it is completed voluntarily by the parties participating in the meeting: Application for plea bargaining. Guidelines for mutually satisfactory disposition. --- Report of mutually satisfactory disposition to be submitted before Court. Disposal of case. Judgment of Court. Finality of judgment. Power of Court in plea bargaining. Period of detention undergone by accused to be set off against sentence of imprisonment. Savings. Provided further that if the victim of the case or the accused so desires, he may participate in such meeting with his advocate engaged in the case.",
+     "aasan": "अदालत दोनों पक्षों को बुलाकर आपसी समझौता कराने की कोशिश करेगी — पुलिस रिपोर्ट वाले मामले में पीड़ित और अभियोजन को भी बुलाया जाएगा।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 291",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "292",
+     "title": "समझौते की रिपोर्ट",
+     "part": "अध्याय 23 — अभियोग-सौदा",
+     "kitabi": "Where in a meeting under section 291, a satisfactory disposition of the case has been worked out, the Court shall prepare a report of such disposition which shall be signed by the presiding officer of the Court and all other persons who participated in the meeting and if no such disposition has been worked out, the Court shall record such observation and proceed further in accordance with the provisions of this Sanhita from the stage the application under sub-section (1) of section 290 has been filed in such case.",
+     "aasan": "समझौता बन जाने पर अदालत उसकी रिपोर्ट तैयार करेगी, जिस पर न्यायाधीश और सभी पक्ष हस्ताक्षर करेंगे।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 292",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "293",
+     "title": "मामले का निपटारा और मुआवज़ा",
+     "part": "अध्याय 23 — अभियोग-सौदा",
+     "kitabi": "Where a satisfactory disposition of the case has been worked out under section 292, the Court shall dispose of the case in the following manner, namely:— (a) the Court shall award the compensation to the victim in accordance with the disposition under section 292 and hear the parties on the quantum of the punishment, releasing of the accused on probation of good conduct or after admonition under section 401 or for dealing with the accused under the provisions of the Probation of Offenders Act, 1958 or any other law for the time being in force and follow the procedure specified in the succeeding clauses for imposing the punishment on the accused; (b) after hearing the parties under clause (a), if the Court is of the view that section 401 or the provisions of the Probation of Offenders Act, 1958 or any other law for the time being in force are attracted in the case of the accused, it may release the accused on probation or provide the benefit of any such law; (c) after hearing the parties under clause (b), if the Court finds that minimum punishment has been provided under the law for the offence committed by the accused, it may sentence the accused to half of such minimum punishment, and where the accused is a first-time offender and has not been convicted of any offence in the past, it may sentence the accused to one-fourth of such minimum punishment; (d) in case after hearing the parties under clause (b), the Court finds that the offence committed by the accused is not covered under clause (b) or clause (c), then, it may sentence the accused to one-fourth of the punishment provided or extendable for such offence and where the accused is a first-time offender and has not been convicted of any offence in the past, it may sentence the accused to one-sixth of the punishment provided or extendable, for such offence.",
+     "aasan": "समझौते के बाद अदालत पीड़ित को मुआवज़ा देगी और आरोपी को तय सज़ा या जुर्माना सुनाएगी, जिसमें हिरासत की अवधि जोड़ी जाएगी।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 293",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "294",
+     "title": "फ़ैसला खुली अदालत में",
+     "part": "अध्याय 23 — अभियोग-सौदा",
+     "kitabi": "The Court shall deliver its judgment in terms of section 293 in the open Court and the same shall be signed by the presiding officer of the Court.",
+     "aasan": "अदालत अपना फ़ैसला खुली अदालत में सुनाएगी और उस पर न्यायाधीश के हस्ताक्षर होंगे।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 294",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "295",
+     "title": "फ़ैसला अंतिम, अपील नहीं",
+     "part": "अध्याय 23 — अभियोग-सौदा",
+     "kitabi": "The judgment delivered by the Court under this section shall be final and no appeal (except the special leave petition under article 136 and writ petition under articles 226 and 227 of the Constitution) shall lie in any Court against such judgment.",
+     "aasan": "अभियोग-सौदे वाला फ़ैसला अंतिम होता है; उसके खिलाफ़ कोई अपील नहीं, सिर्फ़ संविधान के विशेष अधिकार वाले रिट ही चल सकते हैं।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 295",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "296",
+     "title": "अदालत की शक्तियाँ",
+     "part": "अध्याय 23 — अभियोग-सौदा",
+     "kitabi": "A Court shall have, for the purposes of discharging its functions under this Chapter, all the powers vested in respect of bail, trial of offences and other matters relating to the disposal of a case in such Court under this Sanhita.",
+     "aasan": "इस अध्याय के काम के लिए अदालत के पास वही शक्तियाँ होंगी जो जमानत, सुनवाई और मामले के निपटारे के लिए इस संहिता में हैं।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 296",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "297",
+     "title": "हिरासत की अवधि जोड़ना",
+     "part": "अध्याय 23 — अभियोग-सौदा",
+     "kitabi": "The provisions of section 468 shall apply, for setting off the period of detention undergone by the accused against the sentence of imprisonment imposed under this Chapter, in the same manner as they apply in respect of the imprisonment under other provisions of this Sanhita.",
+     "aasan": "जो अवधि आरोपी हिरासत में रह चुका है, वह धारा 468 के तरीक़े से सज़ा में जोड़ी जाएगी।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 297",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "298",
+     "title": "इस अध्याय का प्रभाव",
+     "part": "अध्याय 23 — अभियोग-सौदा",
+     "kitabi": "The provisions of this Chapter shall have effect notwithstanding anything inconsistent therewith contained in any other provisions of this Sanhita and nothing in such other provisions shall be construed to constrain the meaning of any provision of this Chapter. 20 of 1958. 20 of 1958. --- 2 of 2016. *Explanation.*—For the purposes of this Chapter, the expression \"Public Prosecutor\" has the meaning assigned to it under clause (v) of section 2 and includes an Assistant Public Prosecutor appointed under section 19.",
+     "aasan": "इस अध्याय के नियम उस स्थिति में भी लागू होंगे जहाँ संहिता में कहीं और कुछ अलग लिखा हो।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 298",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "299",
+     "title": "अभियोग-सौदे की बातें कहीं और इस्तेमाल नहीं",
+     "part": "अध्याय 23 — अभियोग-सौदा",
+     "kitabi": "Notwithstanding anything contained in any law for the time being in force, the statements or facts stated by an accused in an application for plea bargaining filed under section 290 shall not be used for any other purpose except for the purpose of this Chapter.",
+     "aasan": "अभियोग-सौदे की अर्ज़ी में आरोपी ने जो बातें कहीं, वे किसी दूसरे काम के लिए इस्तेमाल नहीं की जा सकतीं।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 299",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "300",
+     "title": "किशोरों पर लागू नहीं",
+     "part": "अध्याय 23 — अभियोग-सौदा",
+     "kitabi": "Nothing in this Chapter shall apply to any juvenile or child as defined in section 2 of the Juvenile Justice (Care and Protection of Children) Act, 2015. ### CHAPTER XXIV ATTENDANCE OF PERSONS CONFINED OR DETAINED IN PRISONS",
+     "aasan": "यह अध्याय किसी किशोर या बच्चे पर लागू नहीं होता, जैसा किशोर न्याय अधिनियम 2015 में परिभाषित है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 300",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "301",
+     "title": "इस अध्याय के शब्दों का अर्थ",
+     "part": "अध्याय 24 — कारागार में बंद या निरुद्ध व्यक्तियों की उपस्थिति",
+     "kitabi": "In this Chapter,— (a) \"detained\" includes detained under any law providing for preventive detention; (b) \"prison\" includes,— (i) any place which has been declared by the State Government, by general or special order, to be a subsidiary jail; *(ii)* any reformatory, Borstal institution or other institution of a like nature.",
+     "aasan": "इस अध्याय में 'निरुद्ध' का मतलब निवारक निरोध में रखा गया व्यक्ति भी है, और 'कारागार' में उसकी उपशाखाएँ भी शामिल हैं।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 301",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "302",
+     "title": "बंद व्यक्ति को अदालत में लाना",
+     "part": "अध्याय 24 — कारागार में बंद या निरुद्ध व्यक्तियों की उपस्थिति",
+     "kitabi": "(1) Whenever, in the course of an inquiry, trial or proceeding under this Sanhita, it appears to a Criminal Court,— (a) that a person confined or detained in a prison should be brought before the Court for answering to a charge of an offence, or for the purpose of any proceedings against him; or (b) that it is necessary for the ends of justice to examine such person as a witness, the Court may make an order requiring the officer in charge of the prison to produce such person before the Court answering to the charge or for the purpose of such proceeding or for giving evidence. (2) Where an order under sub-section (1) is made by a Magistrate of the second class, it shall not be forwarded to, or acted upon by, the officer in charge of the prison unless it is countersigned by the Chief Judicial Magistrate, to whom such Magistrate is subordinate. (3) Every order submitted for countersigning under sub-section (2) shall be accompanied by a statement of the facts which, in the opinion of the Magistrate, render the order necessary, and the Chief Judicial Magistrate to whom it is submitted may, after considering such statement, decline to countersign the order.",
+     "aasan": "अगर कारागार में बंद व्यक्ति को मुकदमे के लिए अदालत में लाना ज़रूरी हो, तो अदालत आदेश देकर उसे ला सकती है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 302",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "303",
+     "title": "सरकार का आदेश — किसे नहीं लाना",
+     "part": "अध्याय 24 — कारागार में बंद या निरुद्ध व्यक्तियों की उपस्थिति",
+     "kitabi": "(1) The State Government or the Central Government, as the case may be, may, at any time, having regard to the matters specified in sub-section (2), by general or special order, direct that any person or class of persons shall not be removed from the prison in which he or they may be confined or detained, and thereupon, so long as the order remains in force, no order made under section 302, whether before or after the order of the State Government or the Central Government, shall have effect in respect of such person or class of persons. (2) Before making an order under sub-section (1), the State Government or the Central Government in the cases instituted by its central agency, as the case may be, shall have regard to the following matters, namely:— (a) the nature of the offence for which, or the grounds on which, the person or class of persons has been ordered to be confined or detained in prison; Statements of accused not to be used. Nonapplication of Chapter. Definitions. Power to require attendance of prisoners. Power of State Government or Central Government to exclude certain persons from operation of section 302. --- Officer in charge of prison to abstain from carrying out order in certain contingencies. Prisoner to be brought to Court in custody. Power to issue commission for examination of witness in prison. Language of Courts. Evidence to be taken in presence of accused. Record in summonscases and inquiries. (b) the likelihood of the disturbance of public order if the person or class of persons is allowed to be removed from the prison; (c) the public interest, generally.",
+     "aasan": "केंद्र या राज्य सरकार तय कारणों से आदेश दे सकती है कि कोई व्यक्ति या श्रेणी कारागार से बाहर न लाई जाए।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 303",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "304",
+     "title": "बीमार या अयोग्य हो तो",
+     "part": "अध्याय 24 — कारागार में बंद या निरुद्ध व्यक्तियों की उपस्थिति",
+     "kitabi": "Where the person in respect of whom an order is made under section 302— (a) is by reason of sickness or infirmity unfit to be removed from the prison; or (b) is under committal for trial or under remand pending trial or pending a preliminary investigation; or (c) is in custody for a period which would expire before the expiration of the time required for complying with the order and for taking him back to the prison in which he is confined or detained; or (d) is a person to whom an order made by the State Government or the Central Government under section 303 applies, the officer in charge of the prison shall abstain from carrying out the Court's order and shall send to the Court a statement of reasons for so abstaining: Provided that where the attendance of such person is required for giving evidence at a place not more than twenty-five kilometres distance from the prison, the officer in charge of the prison shall not so abstain for the reason mentioned in clause (b).",
+     "aasan": "अगर व्यक्ति बीमारी या कमज़ोरी से ले जाने योग्य न हो, या मुकदमा लंबित हो, तो उसे अदालत में नहीं लाया जाएगा।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 304",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "305",
+     "title": "कारागार अधिकारी का कर्तव्य",
+     "part": "अध्याय 24 — कारागार में बंद या निरुद्ध व्यक्तियों की उपस्थिति",
+     "kitabi": "Subject to the provisions of section 304, the officer in charge of the prison shall, upon delivery of an order made under sub-section (1) of section 302 and duly countersigned, where necessary, under sub-section (2) thereof, cause the person named in the order to be taken to the Court in which his attendance is required, so as to be present there at the time mentioned in the order, and shall cause him to be kept in custody in or near the Court until he has been examined or until the Court authorises him to be taken back to the prison in which he was confined or detained.",
+     "aasan": "आदेश मिलने पर कारागार का प्रभारी व्यक्ति को अदालत में पेश कराने का इंतज़ाम करेगा।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 305",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "306",
+     "title": "अदालत की शक्ति पर असर नहीं",
+     "part": "अध्याय 24 — कारागार में बंद या निरुद्ध व्यक्तियों की उपस्थिति",
+     "kitabi": "The provisions of this Chapter shall be without prejudice to the power of the Court to issue, under section 319, a commission for the examination, as a witness, of any person confined or detained in a prison; and the provisions of Part B of Chapter XXV shall apply in relation to the examination on commission of any such person in the prison as they apply in relation to the examination on commission of any other person. ### CHAPTER XXV ##### EVIDENCE IN INQUIRIES AND TRIALS ### <em>A.</em>—<em>Mode of taking and recording evidence</em>",
+     "aasan": "यह अध्याय अदालत की उस शक्ति को नहीं रोकता जिससे वह कारागार में बंद व्यक्ति की गवाही कमीशन से ले सके।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 306",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "307",
+     "title": "अदालतों की भाषा",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "The State Government may determine what shall be, for purposes of this Sanhita, the language of each Court within the State other than the High Court.",
+     "aasan": "हाई कोर्ट को छोड़कर राज्य की हर अदालत की भाषा राज्य सरकार तय करेगी।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 307",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "308",
+     "title": "सबूत आरोपी की उपस्थिति में",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "Except as otherwise expressly provided, all evidence taken in the course of the trial or other proceeding shall be taken in the presence of the accused, or, when his personal attendance is dispensed with, in the presence of his advocate including through audio-video electronic means at the designated place to be notified by the State Government: Provided that where the evidence of a woman below the age of eighteen years who is alleged to have been subjected to rape or any other sexual offence, is to be recorded, the Court may take appropriate measures to ensure that such woman is not confronted by the accused while at the same time ensuring the right of cross-examination of the accused. *Explanation.*—In this section, \"accused\" includes a person in relation to whom any proceeding under Chapter IX has been commenced under this Sanhita.",
+     "aasan": "सारे सबूत आरोपी के सामने लिए जाएँगे — और अगर उसकी व्यक्तिगत उपस्थिति से छूट दी गई हो, तो उसके वकील के सामने।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 308",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "309",
+     "title": "समन-मामलों में सबूत दर्ज करना",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "(1) In all summons-cases tried before a Magistrate, in all inquiries under sections 164 to 167 (both inclusive), and in all proceedings under section 491 otherwise than in the course of a trial, the Magistrate shall, as the examination of each witness proceeds, make a memorandum of the substance of the evidence in the language of the Court: --- Provided that if the Magistrate is unable to make such memorandum himself, he shall, after recording the reason of his inability, cause such memorandum to be made in writing or from his dictation in open Court. (2) Such memorandum shall be signed by the Magistrate and shall form part of the record.",
+     "aasan": "समन-मामलों और तय जाँचों में मजिस्ट्रेट हर गवाह की गवाही के दौरान उसे लिखवाता जाएगा।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 309",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "310",
+     "title": "वारंट-मामलों में सबूत दर्ज करना",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "(1) In all warrant-cases tried before a Magistrate, the evidence of each witness shall, as his examination proceeds, be taken down in writing either by the Magistrate himself or by his dictation in open Court or, where he is unable to do so owing to a physical or other incapacity, under his direction and superintendence, by an officer of the Court appointed by him in this behalf: Provided that evidence of a witness under this sub-section may also be recorded by audio-video electronic means in the presence of the advocate of the person accused of the offence. (2) Where the Magistrate causes the evidence to be taken down, he shall record a certificate that the evidence could not be taken down by himself for the reasons referred to in sub-section (1). (3) Such evidence shall ordinarily be taken down in the form of a narrative; but the Magistrate may, in his discretion take down, or cause to be taken down, any part of such evidence in the form of question and answer. (4) The evidence so taken down shall be signed by the Magistrate and shall form part of the record.",
+     "aasan": "वारंट-मामलों में हर गवाह की गवाही मजिस्ट्रेट खुद या अपने बोलने पर लिखवाएगा, और गवाही के साथ उसकी गिनती भी दर्ज होगी।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 310",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "311",
+     "title": "सत्र में सबूत दर्ज करना",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "(1) In all trials before a Court of Session, the evidence of each witness shall, as his examination proceeds, be taken down in writing either by the presiding Judge himself or by his dictation in open Court, or under his direction and superintendence, by an officer of the Court appointed by him in this behalf. (2) Such evidence shall ordinarily be taken down in the form of a narrative, but the presiding Judge may, in his discretion, take down, or cause to be taken down, any part of such evidence in the form of question and answer. (3) The evidence so taken down shall be signed by the presiding Judge and shall form part of the record.",
+     "aasan": "सत्र न्यायालय में न्यायाधीश खुद या अपने निर्देश पर हर गवाह की गवाही लिखवाएगा।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 311",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "312",
+     "title": "किस भाषा में सबूत लिखा जाए",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "In every case where evidence is taken down under section 310 or section 311,— (a) if the witness gives evidence in the language of the Court, it shall be taken down in that language; (b) if he gives evidence in any other language, it may, if practicable, be taken down in that language, and if it is not practicable to do so, a true translation of the evidence in the language of the Court shall be prepared as the examination of the witness proceeds, signed by the Magistrate or presiding Judge, and shall form part of the record; (c) where under clause (b) evidence is taken down in a language other than the language of the Court, a true translation thereof in the language of the Court shall be prepared as soon as practicable, signed by the Magistrate or presiding Judge, and shall form part of the record: Provided that when under clause (b) evidence is taken down in English and a translation thereof in the language of the Court is not required by any of the parties, the Court may dispense with such translation.",
+     "aasan": "अगर गवाह अदालत की भाषा में बोले तो वह उसी में लिखा जाएगा, वरना उसकी भाषा में लिखकर अदालत की भाषा में अनुवाद भी साथ रखा जाएगा।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 312",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "313",
+     "title": "गवाही पढ़कर सुनाना और हस्ताक्षर",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "(1) As the evidence of each witness taken under section 310 or section 311 is completed, it shall be read over to him in the presence of the accused, if in attendance, or of his advocate, if he appears by an advocate, and shall, if necessary, be corrected. Record in warrant-cases. Record in trial before Court of Session. Language of record of evidence. Procedure in regard to such evidence when completed. --- Interpretation of evidence to accused or his advocate. Remarks respecting demeanour of witness. Record of examination of accused. Interpreter to be bound to interpret truthfully. Record in High Court. When attendance of witness may be dispensed with and commission issued. (2) If the witness denies the correctness of any part of the evidence when the same is read over to him, the Magistrate or presiding Judge may, instead of correcting the evidence, make a memorandum thereon of the objection made to it by the witness and shall add such remarks as he thinks necessary. (3) If the record of the evidence is in a language different from that in which it has been given and the witness does not understand that language, the record shall be interpreted to him in the language in which it was given, or in a language which he understands.",
+     "aasan": "हर गवाह की गवाही पूरी होने पर उसे आरोपी या उसके वकील के सामने पढ़कर सुनाई जाएगी और उस पर हस्ताक्षर लिए जाएँगे।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 313",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "314",
+     "title": "समझ न आने वाली भाषा का अनुवाद",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "(1) Whenever any evidence is given in a language not understood by the accused, and he is present in Court in person, it shall be interpreted to him in open Court in a language understood by him. (2) If he appears by an advocate and the evidence is given in a language other than the language of the Court, and not understood by the advocate, it shall be interpreted to such advocate in that language. (3) When documents are put for the purpose of formal proof, it shall be in the discretion of the Court to interpret as much thereof as appears necessary.",
+     "aasan": "अगर गवाही ऐसी भाषा में हो जो आरोपी न समझे और वह खुद मौजूद हो, तो खुली अदालत में उसका अनुवाद सुनाया जाएगा।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 314",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "315",
+     "title": "गवाह के बर्ताव की टिप्पणी",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "When a presiding Judge or Magistrate has recorded the evidence of a witness, he shall also record such remarks (if any) as he thinks material respecting the demeanour of such witness whilst under examination.",
+     "aasan": "गवाही दर्ज करते समय न्यायाधीश या मजिस्ट्रेट गवाह के बर्ताव पर जो ज़रूरी लगे, वह भी लिखेगा।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 315",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "316",
+     "title": "आरोपी से पूछताछ पूरी दर्ज हो",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "(1) Whenever the accused is examined by any Magistrate, or by a Court of Session, the whole of such examination, including every question put to him and every answer given by him, shall be recorded in full by the presiding Judge or Magistrate himself or where he is unable to do so owing to a physical or other incapacity, under his direction and superintendence by an officer of the Court appointed by him in this behalf. (2) The record shall, if practicable, be in the language in which the accused is examined or, if that is not practicable, in the language of the Court. (3) The record shall be shown or read to the accused, or, if he does not understand the language in which it is written, shall be interpreted to him in a language which he understands, and he shall be at liberty to explain or add to his answers. (4) It shall thereafter be signed by the accused and by the Magistrate or presiding Judge, who shall certify under his own hand that the examination was taken in his presence and hearing and that the record contains a full and true account of the statement made by the accused: Provided that where the accused is in custody and is examined through electronic communication, his signature shall be taken within seventy-two hours of such examination. (5) Nothing in this section shall be deemed to apply to the examination of an accused person in the course of a summary trial.",
+     "aasan": "आरोपी से जो भी सवाल पूछे जाएँ और जो भी जवाब मिलें, सब पूरे दर्ज होंगे।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 316",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "317",
+     "title": "दुभाषिए का कर्तव्य",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "When the services of an interpreter are required by any Criminal Court for the interpretation of any evidence or statement, he shall be bound to state the true interpretation of such evidence or statement.",
+     "aasan": "जब अदालत को दुभाषिए की ज़रूरत हो, तो वह सच्चा अनुवाद बताने के लिए बाध्य होगा।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 317",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "318",
+     "title": "हाई कोर्ट के नियम",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "Every High Court may, by general rule, prescribe the manner in which the evidence of witnesses and the examination of the accused shall be taken down in cases coming before it, and such evidence and examination shall be taken down in accordance with such rule. ### <em>B.</em>—<em>Commissions for the examination of witnesses</em>",
+     "aasan": "हाई कोर्ट सामान्य नियम बनाकर तय कर सकती है कि उसके सामने गवाही और आरोपी की पूछताछ कैसे दर्ज होगी।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 318",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "319",
+     "title": "गवाह के लिए कमीशन कब",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "(1) Whenever, in the course of any inquiry, trial or other proceeding under this Sanhita, it appears to a Court or Magistrate that the examination of a witness is necessary for the ends of justice, and that the attendance of such witness cannot be procured without an amount of delay, expense or inconvenience which, under the circumstances of the case, would be unreasonable, the Court or Magistrate may dispense with such attendance and may issue a commission for the examination of the witness in accordance with the provisions of this Chapter: Provided that where the examination of the President or the Vice-President of India or the Governor of a State or the Administrator of a Union territory as a witness is necessary for the ends of justice, a commission shall be issued for the examination of such a witness. (2) The Court may, when issuing a commission for the examination of a witness for the prosecution, direct that such amount as the Court considers reasonable to meet the expenses of the accused, including the advocate's fees, be paid by the prosecution.",
+     "aasan": "अगर गवाह अदालत आ न सके और उसकी गवाही न्याय के लिए ज़रूरी हो, तो अदालत कमीशन जारी करके उसकी गवाही कहीं और दर्ज करा सकती है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 319",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "320",
+     "title": "कमीशन किसे भेजा जाए",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "(1) If the witness is within the territories to which this Sanhita extends, the commission shall be directed to the Chief Judicial Magistrate within whose local jurisdiction the witness is to be found. (2) If the witness is in India, but in a State or an area to which this Sanhita does not extend, the commission shall be directed to such Court or officer as the Central Government may, by notification, specify in this behalf. (3) If the witness is in a country or place outside India and arrangements have been made by the Central Government with the Government of such country or place for taking the evidence of witnesses in relation to criminal matters, the commission shall be issued in such form, directed to such Court or officer, and sent to such authority for transmission as the Central Government may, by notification, prescribe in this behalf.",
+     "aasan": "गवाह भारत में हो तो कमीशन उस जगह के मुख्य न्यायिक मजिस्ट्रेट को जाएगा, और विदेश में हो तो तय तरीक़े से भेजा जाएगा।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 320",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "321",
+     "title": "कमीशन मिलने पर कार्रवाई",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "Upon receipt of the commission, the Chief Judicial Magistrate or such Magistrate as he may appoint in this behalf, shall summon the witness before him or proceed to the place where the witness is, and shall take down his evidence in the same manner, and may for this purpose exercise the same powers, as in trials of warrant-cases under this Sanhita.",
+     "aasan": "कमीशन मिलने पर मुख्य न्यायिक मजिस्ट्रेट गवाह को बुलाकर या उसके पास जाकर उसकी गवाही दर्ज करेगा।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 321",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "322",
+     "title": "लिखित सवाल भेजना",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "(1) The parties to any proceeding under this Sanhita in which a commission is issued may respectively forward any interrogatories in writing which the Court or Magistrate directing the commission may think relevant to the issue, and it shall be lawful for the Magistrate, Court or officer to whom the commission, is directed, or to whom the duty of executing it is delegated, to examine the witness upon such interrogatories. (2) Any such party may appear before such Magistrate, Court or Officer by an advocate, or if not in custody, in person, and may examine, cross-examine and re-examine the said witness.",
+     "aasan": "दोनों पक्ष लिखित सवाल भेज सकते हैं, और अदालत उन्हें गवाह से पूछवा सकती है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 322",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "323",
+     "title": "कमीशन लौटाना",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "(1) After any commission issued under section 319 has been duly executed, it shall be returned, together with the deposition of the witness examined thereunder, to the Court or Magistrate issuing the commission; and the commission, the return thereto and the deposition shall be open at all reasonable times to inspection of the parties, and may, subject to all just exceptions, be read in evidence in the case by either party, and shall form part of the record. (2) Any deposition so taken, if it satisfies the conditions specified by section 27 of the Bharatiya Sakshya Adhiniyam, 2023, may also be received in evidence at any subsequent stage of the case before another Court.",
+     "aasan": "काम पूरा होने पर कमीशन गवाही के साथ उसी अदालत को लौटाया जाएगा जिसने भेजा था।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 323",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "324",
+     "title": "सुनवाई टालना",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "In every case in which a commission is issued under section 319, the inquiry, trial or other proceeding may be adjourned for a specified time reasonably sufficient for the execution and return of the commission.",
+     "aasan": "कमीशन के चलने के लिए अदालत सुनवाई को उचित समय तक टाल सकती है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 324",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "325",
+     "title": "और अदालतों के कमीशन पर भी लागू",
+     "part": "अध्याय 25 — जाँच और विचारण संबंधी सामान्य उपबंध",
+     "kitabi": "(1) The provisions of section 321 and so much of section 322 and section 323 as relate to the execution of a commission and its return shall apply in respect of commissions issued by any of the Courts, Judges or Magistrates hereinafter mentioned as they apply to commissions issued under section 319. Commission to whom to be issued. Execution of commissions. Parties may examine witnesses. Return of commission. Adjournment of proceeding. Execution of foreign commissions. --- Deposition of medical witness. Identification report of Magistrate. (2) The Courts, Judges and Magistrates referred to in sub-section (1) are— Evidence of officers of Mint. (a) any such Court, Judge or Magistrate exercising jurisdiction within an area in India to which this Sanhita does not extend, as the Central Government may, by notification, specify in this behalf; (b) any Court, Judge or Magistrate exercising jurisdiction in any such country or place outside India, as the Central Government may, by notification, specify in this behalf, and having authority, under the law in force in that country or place, to issue commissions for the examination of witnesses in relation to criminal matters.",
+     "aasan": "कमीशन भेजने और लौटाने के ये नियम उन कमीशन पर भी लागू होंगे जो हाई कोर्ट या दूसरी अदालतें भेजें।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 325",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
     }
    ]
   }
