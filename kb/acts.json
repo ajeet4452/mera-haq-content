@@ -21884,6 +21884,116 @@
      "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 189",
      "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
      "questions": []
+    },
+    {
+     "number": "190",
+     "title": "अभियुक्त को मजिस्ट्रेट के सामने भेजना",
+     "part": "अध्याय 13 — पुलिस को सूचना और जाँच की शक्तियाँ",
+     "kitabi": "(1) If, upon an investigation under this Chapter, it appears to the officer in charge of the police station that there is sufficient evidence or reasonable ground as aforesaid, such officer shall forward the accused under custody to a Magistrate empowered to take cognizance of the offence upon a police report and to try the accused or commit him for trial, or, if the offence is bailable and the accused is able to give security, shall take security from him for his appearance before such Magistrate on a day fixed and for his attendance from day to day before such Magistrate until otherwise directed: Provided that if the accused is not in custody, the police officer shall take security from such person for his appearance before the Magistrate and the Magistrate to whom such report is forwarded shall not refuse to accept the same on the ground that the accused is not taken in custody. (2) When the officer in charge of a police station forwards an accused person to a Magistrate or takes security for his appearance before such Magistrate under this section, he shall send to such Magistrate any weapon or other article which it may be necessary to produce before him, and shall require the complainant (if any) and so many of the persons who appear to such officer to be acquainted with the facts and circumstances of the case as he may think necessary, to execute a bond to appear before the Magistrate as thereby directed and prosecute or give evidence (as the case may be) in the matter of the charge against the accused. (3) If the Court of the Chief Judicial Magistrate is mentioned in the bond, such Court shall be held to include any Court to which such Magistrate may refer the case for inquiry or trial, provided reasonable notice of such reference is given to such complainant or persons. (4) The officer in whose presence the bond is executed shall deliver a copy thereof to one of the persons who executed it, and shall then send to the Magistrate the original with his report. Report of investigation by subordinate police officer. Release of accused when evidence deficient. Cases to be sent to Magistrate, when evidence is sufficient. --- Complainant and witnesses not to be required to accompany police officer and not to be subject to restraint. Diary of proceedings in investigation. Report of police officer on completion of investigation.",
+     "aasan": "जाँच में अगर पुलिस को लगे कि आरोप साबित करने के लिए पर्याप्त सबूत या उचित आधार हैं, तो वह अभियुक्त को हिरासत में उस मजिस्ट्रेट के पास भेजेगी जो पुलिस रिपोर्ट पर मुकदमा चला सकता है। अगर अपराध जमानती है और अभियुक्त जमानत दे सकता है, तो उसे मुचलके पर रिहा किया जा सकता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 190",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "191",
+     "title": "शिकायतकर्ता और गवाह पर बेकार बंधन नहीं",
+     "part": "अध्याय 13 — पुलिस को सूचना और जाँच की शक्तियाँ",
+     "kitabi": "No complainant or witness on his way to any Court shall be required to accompany a police officer, or shall be subjected to unnecessary restraint or inconvenience, or required to give any security for his appearance other than his own bond: Provided that if any complainant or witness refuses to attend or to execute a bond as directed in section 190, the officer in charge of the police station may forward him in custody to the Magistrate, who may detain him in custody until he executes such bond, or until the hearing of the case is completed.",
+     "aasan": "अदालत जाते समय किसी शिकायतकर्ता या गवाह को पुलिस अधिकारी के साथ चलने, बेकार रोक-टोक या तकलीफ़ सहने, या अपने मुचलके के अलावा कोई और जमानत देने के लिए मजबूर नहीं किया जा सकता। अगर वह मुचलका देने से मना करे, तो थाना प्रभारी उसे मजिस्ट्रेट के पास भेज सकता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 191",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "192",
+     "title": "जाँच की रोज़नामचा (केस डायरी)",
+     "part": "अध्याय 13 — पुलिस को सूचना और जाँच की शक्तियाँ",
+     "kitabi": "(1) Every police officer making an investigation under this Chapter shall day by day enter his proceedings in the investigation in a diary, setting forth the time at which the information reached him, the time at which he began and closed his investigation, the place or places visited by him, and a statement of the circumstances ascertained through his investigation. (2) The statements of witnesses recorded during the course of investigation under section 180 shall be inserted in the case diary. (3) The diary referred to in sub-section (1) shall be a volume and duly paginated. (4) Any Criminal Court may send for the police diaries of a case under inquiry or trial in such Court, and may use such diaries, not as evidence in the case, but to aid it in such inquiry or trial. (5) Neither the accused nor his agents shall be entitled to call for such diaries, nor shall he or they be entitled to see them merely because they are referred to by the Court; but, if they are used by the police officer who made them to refresh his memory, or if the Court uses them for the purpose of contradicting such police officer, the provisions of section 148 or section 164, as the case may be, of the Bharatiya Sakshya Adhiniyam, 2023, shall apply.",
+     "aasan": "जाँच करने वाला हर पुलिस अधिकारी अपनी कार्रवाई हर दिन डायरी में दर्ज करेगा — सूचना कब मिली, जाँच कब शुरू और कब बंद हुई, कौन-कौन सी जगह गया, और जाँच में क्या-क्या पता चला।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 192",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "193",
+     "title": "जाँच बिना अनावश्यक देर पूरी हो",
+     "part": "अध्याय 13 — पुलिस को सूचना और जाँच की शक्तियाँ",
+     "kitabi": "(1) Every investigation under this Chapter shall be completed without unnecessary delay. (2) The investigation in relation to an offence under sections 64, 65, 66, 67, 68, 70, 71 of the Bharatiya Nyaya Sanhita, 2023 or under sections 4, 6, 8 or section 10 of the Protection of Children from Sexual Offences Act, 2012 shall be completed within two months from the date on which the information was recorded by the officer in charge of the police station. (3) (i) As soon as the investigation is completed, the officer in charge of the police station shall forward, including through electronic communication to a Magistrate empowered to take cognizance of the offence on a police report, a report in the form as the State Government may, by rules provide, stating— (a) the names of the parties; (b) the nature of the information; (c) the names of the persons who appear to be acquainted with the circumstances of the case; (d) whether any offence appears to have been committed and, if so, by whom; (e) whether the accused has been arrested; (f) whether the accused has been released on his bond or bail bond; (g) whether the accused has been forwarded in custody under section 190; (h) whether the report of medical examination of the woman has been attached where investigation relates to an offence under sections 64, 65, 66, 67, 68, 70 or section 71 of the Bharatiya Nyaya Sanhita, 2023; (i) the sequence of custody in case of electronic device; 32 of 2012. --- *(ii)* the police officer shall, within a period of ninety days, inform the progress of the investigation by any means including through electronic communication to the informant or the victim; *(iii)* the officer shall also communicate, in such manner as the State Government may, by rules, provide, the action taken by him, to the person, if any, by whom the information relating to the commission of the offence was first given. (4) Where a superior officer of police has been appointed under section 177, the report shall, in any case in which the State Government by general or special order so directs, be submitted through that officer, and he may, pending the orders of the Magistrate, direct the officer in charge of the police station to make further investigation. (5) Whenever it appears from a report forwarded under this section that the accused has been released on his bond or bail bond, the Magistrate shall make such order for the discharge of such bond or bail bond or otherwise as he thinks fit. (6) When such report is in respect of a case to which section 190 applies, the police officer shall forward to the Magistrate along with the report— (a) all documents or relevant extracts thereof on which the prosecution proposes to rely other than those already sent to the Magistrate during investigation; (b) the statements recorded under section 180 of all the persons whom the prosecution proposes to examine as its witnesses. (7) If the police officer is of opinion that any part of any such statement is not relevant to the subject matter of the proceedings or that its disclosure to the accused is not essential in the interests of justice and is inexpedient in the public interest, he shall indicate that part of the statement and append a note requesting the Magistrate to exclude that part from the copies to be granted to the accused and stating his reasons for making such request. (8) Subject to the provisions contained in sub-section (7), the police officer investigating the case shall also submit such number of copies of the police report along with other documents duly indexed to the Magistrate for supply to the accused as required under section 230: Provided that supply of report and other documents by electronic communication shall be considered as duly served. (9) Nothing in this section shall be deemed to preclude further investigation in respect of an offence after a report under sub-section (3) has been forwarded to the Magistrate and, where upon such investigation, the officer in charge of the police station obtains further evidence, oral or documentary, he shall forward to the Magistrate a further report or reports regarding such evidence in the form as the State Government may, by rules, provide; and the provisions of sub-sections (3) to (8) shall, as far as may be, apply in relation to such report or reports as they apply in relation to a report forwarded under sub-section (3): Provided that further investigation during the trial may be conducted with the permission of the Court trying the case and the same shall be completed within a period of ninety days which may be extended with the permission of the Court.",
+     "aasan": "हर जाँच बिना अनावश्यक देर के पूरी होनी चाहिए। भारतीय न्याय संहिता और POCSO की कुछ धाराओं के मामलों में जाँच सूचना दर्ज होने के दो महीने के भीतर पूरी करनी होती है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 193",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "194",
+     "title": "मौत की सूचना पर पुलिस की कार्रवाई",
+     "part": "अध्याय 13 — पुलिस को सूचना और जाँच की शक्तियाँ",
+     "kitabi": "(1) When the officer in charge of a police station or some other police officer specially empowered by the State Government in that behalf receives information that a person has committed suicide, or has been killed by another or by an animal or by machinery or by an accident, or has died under circumstances raising a reasonable suspicion that some other person has committed an offence, he shall immediately give intimation thereof to the nearest Executive Magistrate empowered to hold inquests, and, unless otherwise directed by any rule made by the State Government, or by any general or special order of the District or Sub-divisional Magistrate, shall proceed to the place where the body of such deceased person is, and there, in the presence of two or more respectable inhabitants of the Police to enquire and report on suicide, etc. --- Power to summon persons. Inquiry by Magistrate into cause of death. neighbourhood, shall make an investigation, and draw up a report of the apparent cause of death, describing such wounds, fractures, bruises, and other marks of injury as may be found on the body, and stating in what manner, or by what weapon or instrument (if any), such marks appear to have been inflicted. (2) The report shall be signed by such police officer and other persons, or by so many of them as concur therein, and shall be forwarded to the District Magistrate or the Sub-divisional Magistrate within twenty-four hours. (3) When— (i) the case involves suicide by a woman within seven years of her marriage; or *(ii)* the case relates to the death of a woman within seven years of her marriage in any circumstances raising a reasonable suspicion that some other person committed an offence in relation to such woman; or *(iii)* the case relates to the death of a woman within seven years of her marriage and any relative of the woman has made a request in this behalf; or *(iv)* there is any doubt regarding the cause of death; or (v) the police officer for any other reason considers it expedient so to do, he shall, subject to such rules as the State Government may prescribe in this behalf, forward the body, with a view to its being examined, to the nearest Civil Surgeon, or other qualified medical person appointed in this behalf by the State Government, if the state of the weather and the distance admit of its being so forwarded without risk of such putrefaction on the road as would render such examination useless. (4) The following Magistrates are empowered to hold inquests, namely, any District Magistrate or Sub-divisional Magistrate and any other Executive Magistrate specially empowered in this behalf by the State Government or the District Magistrate.",
+     "aasan": "आत्महत्या, किसी इंसान या जानवर या मशीन से मौत, दुर्घटना, या ऐसी हालत में मौत जिससे लगे कि किसी ने अपराध किया है — ऐसी सूचना मिलने पर थाना प्रभारी तुरंत संबंधित अधिकारियों को सूचना देगा और मौके पर जाकर जाँच करेगा।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 194",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "195",
+     "title": "मौत की जाँच में गवाहों को बुलाना",
+     "part": "अध्याय 13 — पुलिस को सूचना और जाँच की शक्तियाँ",
+     "kitabi": "(1) A police officer proceeding under section 194 may, by order in writing, summon two or more persons as aforesaid for the purpose of the said investigation, and any other person who appears to be acquainted with the facts of the case and every person so summoned shall be bound to attend and to answer truly all questions other than questions the answers to which would have a tendency to expose him to a criminal charge or to a penalty or forfeiture: Provided that no male person under the age of fifteen years or above the age of sixty years or a woman or a mentally or physically disabled person or a person with acute illness shall be required to attend at any place other than the place where such person resides: Provided further that if such person is willing to attend and answer at the police station, such person may be permitted so to do. (2) If the facts do not disclose a cognizable offence to which section 190 applies, such persons shall not be required by the police officer to attend a Magistrate's Court.",
+     "aasan": "मौत की जाँच करते समय पुलिस अधिकारी लिखित आदेश से दो या अधिक लोगों को बुला सकता है। जिसे बुलाया गया हो, उसे आना और सच्चे जवाब देना ज़रूरी है — सिवाय उन सवालों के, जिनके जवाब से वह खुद किसी अपराध में फँस सकता हो।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 195",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "196",
+     "title": "मजिस्ट्रेट द्वारा मौत के कारण की जाँच",
+     "part": "अध्याय 13 — पुलिस को सूचना और जाँच की शक्तियाँ",
+     "kitabi": "(1) When the case is of the nature referred to in clause (i) or clause *(ii)* of sub-section (3) of section 194, the nearest Magistrate empowered to hold inquests shall, and in any other case mentioned in sub-section (1) of section 194, any Magistrate so empowered may hold an inquiry into the cause of death either instead of, or in addition to, the investigation held by the police officer; and if he does so, he shall have all the powers in conducting it which he would have in holding an inquiry into an offence. (2) Where,— (a) any person dies or disappears; or (b) rape is alleged to have been committed on any woman, while such person or woman is in the custody of the police or in any other custody authorised by the Magistrate or the Court, under this Sanhita in addition to the inquiry or investigation held by the police, an inquiry shall be held by the Magistrate within whose local jurisdiction the offence has been committed. (3) The Magistrate holding such an inquiry shall record the evidence taken by him in connection therewith in any manner hereinafter specified according to the circumstances of the case. (4) Whenever such Magistrate considers it expedient to make an examination of the dead body of any person who has been already interred, in order to discover the cause of his death, the Magistrate may cause the body to be disinterred and examined. (5) Where an inquiry is to be held under this section, the Magistrate shall, wherever practicable, inform the relatives of the deceased whose names and addresses are known, and shall allow them to remain present at the inquiry. (6) The Magistrate or the Executive Magistrate or the police officer holding an inquiry or investigation under sub-section (2) shall, within twenty-four hours of the death of a person, forward the body with a view to its being examined to the nearest Civil Surgeon or other qualified medical person appointed in this behalf by the State Government, unless it is not possible to do so for reasons to be recorded in writing. *Explanation.*—In this section, the expression \"relative\" means parents, children, brothers, sisters and spouse. ### CHAPTER XIV ##### JURISDICTION OF THE CRIMINAL COURTS IN INQUIRIES AND TRIALS",
+     "aasan": "कुछ हालतों में मौत के कारण की जाँच मजिस्ट्रेट खुद करेगा, और बाकी हालतों में कर सकता है — पुलिस की जाँच के बजाय या उसके साथ।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 196",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "197",
+     "title": "अपराध कहाँ सुना जाएगा — सामान्य नियम",
+     "part": "अध्याय 14 — जाँच और विचारण में आपराधिक अदालतों का अधिकारक्षेत्र",
+     "kitabi": "Every offence shall ordinarily be inquired into and tried by a Court within whose local jurisdiction it was committed.",
+     "aasan": "हर अपराध की जाँच और सुनवाई आम तौर पर उसी अदालत में होगी जिसके क्षेत्र में वह अपराध हुआ है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 197",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "198",
+     "title": "जगह तय न हो तो कहाँ सुना जाए",
+     "part": "अध्याय 14 — जाँच और विचारण में आपराधिक अदालतों का अधिकारक्षेत्र",
+     "kitabi": "(a) When it is uncertain in which of several local areas an offence was committed; or (b) where an offence is committed partly in one local area and partly in another; or (c) where an offence is a continuing one, and continues to be committed in more local areas than one; or (d) where it consists of several acts done in different local areas, it may be inquired into or tried by a Court having jurisdiction over any of such local areas.",
+     "aasan": "अगर पता न चले कि अपराध किस इलाके में हुआ, या वह कई इलाकों में हुआ, या लगातार होता रहा, या अलग-अलग जगहों की कार्रवाइयों से बना है — तो जिन इलाकों की अदालतों का अधिकार है, उनमें से किसी में भी मामला सुना जा सकता है।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 198",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "199",
+     "title": "काम एक जगह, नतीजा दूसरी जगह",
+     "part": "अध्याय 14 — जाँच और विचारण में आपराधिक अदालतों का अधिकारक्षेत्र",
+     "kitabi": "When an act is an offence by reason of anything which has been done and of a consequence which has ensued, the offence may be inquired into or tried by a Court within whose local jurisdiction such thing has been done or such consequence has ensued.",
+     "aasan": "जब कोई अपराध किसी काम और उसके नतीजे से बनता है, तो मामला उस अदालत में सुना जा सकता है जहाँ वह काम हुआ या जहाँ वह नतीजा हुआ।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 199",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
+    },
+    {
+     "number": "200",
+     "title": "दो जुड़े हुए कामों वाला अपराध",
+     "part": "अध्याय 14 — जाँच और विचारण में आपराधिक अदालतों का अधिकारक्षेत्र",
+     "kitabi": "When an act is an offence by reason of its relation to any other act which is also an offence or which would be an offence if the doer were capable of committing an offence, the first-mentioned offence may be inquired into or tried by a Court within whose local jurisdiction either act was done.",
+     "aasan": "जब एक काम दूसरे काम से जुड़ा होने के कारण अपराध बनता है, तो मामला उस अदालत में सुना जा सकता है जहाँ उन दोनों में से कोई भी काम हुआ।",
+     "source": "भारतीय नागरिक सुरक्षा संहिता 2023, धारा 200",
+     "sourceUrl": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+     "questions": []
     }
    ]
   }
